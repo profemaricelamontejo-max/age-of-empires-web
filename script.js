@@ -1,45 +1,33 @@
 function cargarContenido(archivo, boton) {
 
     fetch(archivo)
+        .then(respuesta => respuesta.text())
+        .then(datos => {
 
-        .then(function(respuesta) {
+            // Mostrar el contenido correspondiente
+            document.getElementById("contenido").innerHTML = datos;
 
-            return respuesta.text();
-
-        })
-
-        .then(function(contenido) {
-
-            document.getElementById("contenido").innerHTML = contenido;
-
-
-            // Buscar todos los botones del menú
-
+            // Quitar la selección de todos los botones
             const botones = document.querySelectorAll("nav button");
 
-
-            // Quitar la clase activo de todos los botones
-
             botones.forEach(function(botonMenu) {
-
                 botonMenu.classList.remove("activo");
-
             });
 
-
-            // Marcar como activo el botón seleccionado
-
+            // Marcar el botón seleccionado
             boton.classList.add("activo");
 
-        })
+            // Bajar suavemente hasta el contenido nuevo
+            document.getElementById("contenido").scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
 
-        .catch(function(error) {
+        })
+        .catch(error => {
+            console.log("Error al cargar el contenido:", error);
 
             document.getElementById("contenido").innerHTML =
                 "<p>No se pudo cargar el contenido.</p>";
-
-            console.log("Error:", error);
-
         });
-
 }
