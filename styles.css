@@ -1,0 +1,247 @@
+/* =========================
+   ESTILO GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111111;
+    color: white;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+header {
+    background-color: #181818;
+    text-align: center;
+    padding: 25px 20px;
+    border-bottom: 3px solid #c89b3c;
+}
+
+header h1 {
+    color: #f1c75b;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dddddd;
+    font-size: 16px;
+}
+
+
+/* =========================
+   BARRA DE NAVEGACIÓN
+========================= */
+
+nav {
+    background-color: #222222;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+}
+
+nav button {
+    background-color: #3b2b1d;
+    color: white;
+    border: 2px solid #c89b3c;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background-color: #c89b3c;
+    color: #111111;
+    transform: translateY(-2px);
+}
+
+/* Botón de la sección seleccionada */
+
+nav button.activo,
+nav button.active {
+    background-color: #c89b3c;
+    color: #111111;
+}
+
+
+/* =========================
+   PORTADA
+========================= */
+
+.hero {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.75)
+        ),
+        url("imagenes/portada.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    color: #f1c75b;
+    text-shadow: 2px 2px 6px black;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 750px;
+    font-size: 20px;
+    line-height: 1.6;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+
+/* =========================
+   CONTENIDO PRINCIPAL
+========================= */
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+#contenido {
+    background-color: #1d1d1d;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #3b3b3b;
+    min-height: 200px;
+}
+
+#contenido h1,
+#contenido h2 {
+    color: #f1c75b;
+    margin-bottom: 15px;
+}
+
+#contenido p {
+    color: #dddddd;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+#contenido ul {
+    padding-left: 25px;
+}
+
+#contenido li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   IMÁGENES DEL CONTENIDO
+========================= */
+
+#contenido img {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 10px;
+    border: 2px solid #c89b3c;
+}
+
+
+/* =========================
+   TARJETAS
+========================= */
+
+.tarjeta {
+    background-color: #292929;
+    padding: 20px;
+    margin: 20px 0;
+    border-left: 5px solid #c89b3c;
+    border-radius: 8px;
+}
+
+.tarjeta h2,
+.tarjeta h3 {
+    color: #f1c75b;
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    color: #dddddd;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   PIE DE PÁGINA
+========================= */
+
+footer {
+    background-color: #181818;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 2px solid #c89b3c;
+}
+
+
+/* =========================
+   ADAPTACIÓN A CELULARES
+========================= */
+
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav button {
+        width: 90%;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    #contenido {
+        padding: 20px;
+    }
+}S
