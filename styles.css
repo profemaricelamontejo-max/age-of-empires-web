@@ -88,7 +88,7 @@ nav button.active {
             rgba(0, 0, 0, 0.35),
             rgba(0, 0, 0, 0.75)
         ),
-        url("imagenes/portada.png");
+        url("portada.png");
 
     background-size: cover;
     background-position: center;
